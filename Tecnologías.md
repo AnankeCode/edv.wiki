@@ -24,4 +24,4 @@
 * [Github](https://github.com)
 
 ## Bases Datos
-* [Oracle](https://www.oracle.com/database/index.html)
+* [Oracle](https://www.oracle.com/database/index.html) Express Edition
